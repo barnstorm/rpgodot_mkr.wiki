@@ -13,6 +13,7 @@
 6. [The database](Lesson-6-The-Database)
 7. [Battles](Lesson-7-Battles)
 8. [Playtest, debug and share](Lesson-8-Playtest-Debug-and-Share)
+- [Image-backed maps](Image-Backed-Maps)
 
 **Reference**
 - [Coming from RPG Maker](Coming-from-RPG-Maker)

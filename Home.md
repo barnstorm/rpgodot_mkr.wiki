@@ -24,6 +24,7 @@
 | [6. The database](Lesson-6-The-Database) | Actors, classes, skills, items, equipment, states, system settings |
 | [7. Battles](Lesson-7-Battles) | Enemies, enemy groups, encounters, battle events, front/side view, turn/ATB/CTB |
 | [8. Playtest, debug and share](Lesson-8-Playtest-Debug-and-Share) | The debug screen, the export checks, building a game for players |
+| [Image-backed maps](Image-Backed-Maps) | A map drawn as one picture in a paint program ("parallax mapping"): navigation, a foreground to walk behind, events |
 
 ## Reference
 
